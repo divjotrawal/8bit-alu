@@ -109,6 +109,6 @@ No silicon fabrication has been performed.
 
 ## Author
 
-Divjot Singh
-Electrical and Electronics Engineering
+Divjot Singh,
+Electrical and Electronics Engineering,
 UIET, Panjab University
