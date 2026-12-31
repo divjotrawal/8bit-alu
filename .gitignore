@@ -1,0 +1,5 @@
+runs/
+alu_sim
+*.vcd
+.DS_Store
+alu_netlist.v

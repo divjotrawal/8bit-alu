@@ -1,0 +1,10 @@
+{
+    "DESIGN_NAME": "alu8",
+    "VERILOG_FILES": ["dir::design.sv"],
+    "PDK": "sky130A",
+    "CLOCK_PORT": null,
+    "CLOCK_PERIOD": 20,
+    "RUN_CTS": false,
+    "RUN_POST_CTS_RESIZER_TIMING": false,
+    "FP_CORE_UTIL": 35
+}
