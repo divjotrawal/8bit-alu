@@ -1,5 +1,5 @@
 # 8-bit ALU | RTL-to-GDSII ASIC Design
-
+![ASIC Layout](docs/alu_layout.png)
 ## Overview
 
 Design, exhaustive functional verification, physical
@@ -112,4 +112,4 @@ No silicon fabrication has been performed.
 
 Divjot Singh
 Electrical and Electronics Engineering
-UIET, Panjab University
+UIET, Panjab University![ASIC Layout](./docs/alu_layout.png)
